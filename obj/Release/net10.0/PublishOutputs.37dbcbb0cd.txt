@@ -1,0 +1,5 @@
+/workspaces/PilesOTiles/bin/Release/net10.0/publish/ConsoleTemplate
+/workspaces/PilesOTiles/bin/Release/net10.0/publish/ConsoleTemplate.dll
+/workspaces/PilesOTiles/bin/Release/net10.0/publish/ConsoleTemplate.deps.json
+/workspaces/PilesOTiles/bin/Release/net10.0/publish/ConsoleTemplate.runtimeconfig.json
+/workspaces/PilesOTiles/bin/Release/net10.0/publish/ConsoleTemplate.pdb

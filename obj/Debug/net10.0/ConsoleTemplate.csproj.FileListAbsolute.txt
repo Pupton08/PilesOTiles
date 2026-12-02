@@ -1,0 +1,15 @@
+/workspaces/PilesOTiles/bin/Debug/net10.0/ConsoleTemplate
+/workspaces/PilesOTiles/bin/Debug/net10.0/ConsoleTemplate.deps.json
+/workspaces/PilesOTiles/bin/Debug/net10.0/ConsoleTemplate.runtimeconfig.json
+/workspaces/PilesOTiles/bin/Debug/net10.0/ConsoleTemplate.dll
+/workspaces/PilesOTiles/bin/Debug/net10.0/ConsoleTemplate.pdb
+/workspaces/PilesOTiles/obj/Debug/net10.0/ConsoleTemplate.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/PilesOTiles/obj/Debug/net10.0/ConsoleTemplate.AssemblyInfoInputs.cache
+/workspaces/PilesOTiles/obj/Debug/net10.0/ConsoleTemplate.AssemblyInfo.cs
+/workspaces/PilesOTiles/obj/Debug/net10.0/ConsoleTemplate.csproj.CoreCompileInputs.cache
+/workspaces/PilesOTiles/obj/Debug/net10.0/ConsoleTemplate.sourcelink.json
+/workspaces/PilesOTiles/obj/Debug/net10.0/ConsoleTemplate.dll
+/workspaces/PilesOTiles/obj/Debug/net10.0/refint/ConsoleTemplate.dll
+/workspaces/PilesOTiles/obj/Debug/net10.0/ConsoleTemplate.pdb
+/workspaces/PilesOTiles/obj/Debug/net10.0/ConsoleTemplate.genruntimeconfig.cache
+/workspaces/PilesOTiles/obj/Debug/net10.0/ref/ConsoleTemplate.dll

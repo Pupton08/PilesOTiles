@@ -145,7 +145,7 @@ class Game
                 }
                 else if (Choice == "D")
                 {
-                    DisplayDiscard();
+                    DisplayDiscard();   
                 }
                 else if (Choice == "S")
                 {
@@ -157,6 +157,10 @@ class Game
             do
             {
                 Pile2 = ChoosePile();
+                if (Pile1 == Pile2)
+                {
+                    System.Console.WriteLine("You have already selected that tile, try again");
+                }
             } while (Pile1 == Pile2);
             TurnsSinceMatch++;
             if (Board[Pile1].Empty() == false && Board[Pile2].Empty() == false)
@@ -280,10 +284,14 @@ class Game
     private int ChoosePile()
     {
         int x = 0, y = 0;
-        Console.Write("Enter x coordinate: ");
-        x = Convert.ToInt32(Console.ReadLine());
-        Console.Write("Enter y coordinate: ");
-        y = Convert.ToInt32(Console.ReadLine());
+        while(x > 9 || x < 1 || y < 1 || y > 9)
+        {
+            Console.Write("Enter x coordinate: ");
+            x = Convert.ToInt32(Console.ReadLine());
+            Console.Write("Enter y coordinate: ");
+            y = Convert.ToInt32(Console.ReadLine());
+            System.Console.WriteLine($"You have choosen tile: ({x},{y})");
+        }
         return GetIndex(x, y);
     }
 
