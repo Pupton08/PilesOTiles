@@ -152,11 +152,11 @@ class Game
                     DisplayScores();
                 }
             }
-            int Pile1 = ChoosePile();
+            int Pile1 = ChoosePile(1);
             int Pile2;
             do
             {
-                Pile2 = ChoosePile();
+                Pile2 = ChoosePile(2);
                 if (Pile1 == Pile2)
                 {
                     System.Console.WriteLine("You have already selected that tile, try again");
@@ -281,16 +281,31 @@ class Game
         Console.WriteLine();
     }
 
-    private int ChoosePile()
+    private int ChoosePile(int n)
     {
         int x = 0, y = 0;
-        while(x > 9 || x < 1 || y < 1 || y > 9)
+        while(x > GridSize || x < 1 || y < 1 || y > GridSize || Board[GetIndex(x,y)].Empty())
         {
-            Console.Write("Enter x coordinate: ");
+            if (n == 1)
+            {
+                Console.Write("Enter x coord for first pile: ");
+            }
+            else if (n == 2)
+            {
+                Console.Write("Enter x coord for second pile: ");
+            }
             x = Convert.ToInt32(Console.ReadLine());
-            Console.Write("Enter y coordinate: ");
+            if (n == 1)
+            {
+                Console.Write("Enter y coord for first pile");
+            }
+            else if (n == 2)
+            {
+                Console.Write("Enter y coord for second pile");
+            }
             y = Convert.ToInt32(Console.ReadLine());
             System.Console.WriteLine($"You have choosen tile: ({x},{y})");
+
         }
         return GetIndex(x, y);
     }
